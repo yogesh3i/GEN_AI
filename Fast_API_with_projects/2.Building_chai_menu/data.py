@@ -3,82 +3,82 @@
 menu_items=[
     {
         "id":1,
-        "name":"Masala Chai",
-        "category":"Chai",
+        "name":"masala chai",
+        "category":"chai",
         "price":30,
-        "description":"Classic Indian tea with ginger and cardamom",
+        "description":"classic indian tea with ginger and cardamom",
         "available":True
     },
     {
         "id":2,
-        "name":"Adrak Chai",
-        "category":"Chai",
+        "name":"adrak chai",
+        "category":"chai",
         "price":25,
-        "description":"Strong ginger tea with milk",
+        "description":"strong ginger tea with milk",
         "available":True
     },
     {
         "id":3,
-        "name":"Elaichi Chai",
-        "category":"Chai",
+        "name":"elaichi chai",
+        "category":"chai",
         "price":28,
-        "description":"Milk tea flavoured with fresh cardamom",
+        "description":"milk tea flavoured with fresh cardamom",
         "available":True
     },
     {
         "id":4,
-        "name":"Kesar Chai",
-        "category":"Chai",
+        "name":"kesar chai",
+        "category":"chai",
         "price":50,
-        "description":"Rich saffron-infused milk tea",
+        "description":"rich saffron-infused milk tea",
         "available":False
     },
     {
         "id":5,
-        "name":"Green Tea",
-        "category":"Healthy",
+        "name":"green tea",
+        "category":"healthy",
         "price":35,
-        "description":"Light and refreshing green tea with a hint of lemon",
+        "description":"light and refreshing green tea with a hint of lemon",
         "available":True
     },
     {
         "id":6,
-        "name":"Cutting Chai",
-        "category":"Chai",
+        "name":"cutting chai",
+        "category":"chai",
         "price":15,
-        "description":"Half-glass Mumbai-style strong tea",
+        "description":"half-glass mumbai-style strong tea",
         "available":True
     },
     {
         "id":7,
-        "name":"Iced Lemon Tea",
-        "category":"Cold Drinks",
+        "name":"iced lemon tea",
+        "category":"cold drinks",
         "price":45,
-        "description":"Chilled black tea with lemon and mint",
+        "description":"chilled black tea with lemon and mint",
         "available":True
     },
     {
         "id":8,
-        "name":"Bun Maska",
-        "category":"Snacks",
+        "name":"bun maska",
+        "category":"snacks",
         "price":40,
-        "description":"Soft bun with butter, perfect with chai",
+        "description":"soft bun with butter, perfect with chai",
         "available":True
     },
     {
         "id":9,
-        "name":"Samosa",
-        "category":"Snacks",
+        "name":"samosa",
+        "category":"snacks",
         "price":20,
-        "description":"Crispy fried pastry stuffed with spiced potatoes",
+        "description":"crispy fried pastry stuffed with spiced potatoes",
         "available":True
     },
     {
         "id":10,
-        "name":"Vada Pav",
-        "category":"Snacks",
+        "name":"vada pav",
+        "category":"snacks",
         "price":25,
-        "description":"Spicy potato fritter in a bun with chutney",
+        "description":"spicy potato fritter in a bun with chutney",
         "available":False
     }
 ]
